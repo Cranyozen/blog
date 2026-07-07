@@ -2,7 +2,7 @@
 mainSections = ["post"]
 # Output page's full content in RSS.
 rssFullContent = true
-favicon        = "img/favicon.jpg"
+favicon        = "img/favicon.png"
 
 # Accepted values: "default", "lastmod"
 # default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
@@ -20,7 +20,7 @@ SortBy              = "default"
 [sidebar]
     emoji    = ""
     subtitle = ""
-    avatar   = "img/avatar.jpg"
+    avatar   = "img/favicon.png"
 
 [article]
     headingAnchor = false
