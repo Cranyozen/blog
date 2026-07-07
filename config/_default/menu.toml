@@ -10,15 +10,23 @@
 [[social]]
     identifier = "github"
     name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+    url        = "https://github.com/Cranyozen"
 
     [social.params]
         icon = "brand-github"
 
 [[social]]
-    identifier = "twitter"
-    name       = "Twitter"
-    url        = "https://twitter.com"
+    identifier = "bilibili"
+    name       = "BiliBili"
+    url        = "https://space.bilibili.com/397782654"
 
     [social.params]
-        icon = "brand-twitter"
+        icon = "brand-bilibili"
+
+[[social]]
+    identifier = "cnb"
+    name       = "CNB"
+    url        = "https://cnb.cool/u/cranyozen"
+
+    [social.params]
+        icon = "brand-cnb"
